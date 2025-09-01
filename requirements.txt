@@ -1,0 +1,5 @@
+numpy==1.24.3
+pandas
+tensorflow==2.13.0
+transformers==4.38.2
+scikit-learn
